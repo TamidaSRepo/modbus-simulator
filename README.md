@@ -40,39 +40,33 @@ Modbus masters connect over TCP or a serial line and see them as real slaves.
 
 ## Download
 
-| Platform | File in this repository |
+Download the simulator from the TamidaS downloads page:
+**[modbuslogic.com/downloads](https://modbuslogic.com/downloads/#simulator)**
+
+| Platform | File |
 |---|---|
-| Windows 10/11 (64-bit) | [tamidas-modbus-simulator.exe](tamidas-modbus-simulator.exe) |
-| macOS, Apple silicon (M1 and later) — installer | [tamidas-modbus-simulator-1.0.0-macos-arm64.pkg](tamidas-modbus-simulator-1.0.0-macos-arm64.pkg) |
-| macOS, Intel — installer | [tamidas-modbus-simulator-1.0.0-macos-x64.pkg](tamidas-modbus-simulator-1.0.0-macos-x64.pkg) |
-| macOS, Apple silicon — portable binary | [tamidas-modbus-simulator-1.0.0-macos-arm64.tar.gz](tamidas-modbus-simulator-1.0.0-macos-arm64.tar.gz) |
-| macOS, Intel — portable binary | [tamidas-modbus-simulator-1.0.0-macos-x64.tar.gz](tamidas-modbus-simulator-1.0.0-macos-x64.tar.gz) |
-| Linux x64 (Ubuntu, Debian, Fedora, …) | [tamidas-modbus-simulator-1.0.0-linux-x64.tar.gz](tamidas-modbus-simulator-1.0.0-linux-x64.tar.gz) |
-| Linux arm64 (Raspberry Pi 4/5 64-bit, ARM servers) | [tamidas-modbus-simulator-1.0.0-linux-arm64.tar.gz](tamidas-modbus-simulator-1.0.0-linux-arm64.tar.gz) |
+| Windows 10/11 (64-bit) | `tamidas-modbus-simulator-1.0.0-windows-x64.zip` |
+| macOS, Apple silicon (M1 and later) — installer | `tamidas-modbus-simulator-1.0.0-macos-arm64.pkg` |
+| macOS, Intel — installer | `tamidas-modbus-simulator-1.0.0-macos-x64.pkg` |
+| macOS, Apple silicon — portable binary | `tamidas-modbus-simulator-1.0.0-macos-arm64.tar.gz` |
+| macOS, Intel — portable binary | `tamidas-modbus-simulator-1.0.0-macos-x64.tar.gz` |
+| Linux x64 (Ubuntu, Debian, Fedora, …) | `tamidas-modbus-simulator-1.0.0-linux-x64.tar.gz` |
+| Linux arm64 (Raspberry Pi 4/5 64-bit, ARM servers) | `tamidas-modbus-simulator-1.0.0-linux-arm64.tar.gz` |
 
 Each file is a self-contained program: no Node.js, no account. The macOS `.pkg` installs the
-`tamidas-modbus-simulator` command; every other file runs in place.
-
-**macOS and Linux — easiest:** one command downloads the right build, checks its SHA-256 and installs it
-for your user (no root, no Gatekeeper prompt):
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/TamidaSRepo/modbus-simulator/main/install.sh | sh
-tamidas-modbus-simulator
-```
-
-The script is [install.sh](install.sh) in this repository, so you can read it before running it.
+`tamidas-modbus-simulator` command and a Dock app; every other file runs in place. The downloads page
+shows the SHA-256 of each file.
 
 ## Getting started
 
 1. **Run the program.**
-   - **Windows:** double-click `tamidas-modbus-simulator.exe`.
+   - **Windows:** unzip and double-click `tamidas-modbus-simulator.exe`.
    - **macOS, installer:** double-click the `.pkg` and click through the installer. It is signed,
      notarised and stapled, so no security prompt appears. It installs **TamidaS Modbus Simulator**
      into your Applications folder — open it from Launchpad or the Applications folder and the web
      interface opens in your browser. Quitting it from the Dock stops the simulator. The command
      `tamidas-modbus-simulator` also works from any Terminal if you prefer.
-   - **macOS, portable:** use the one-line install above, or unpack the `.tar.gz` and double-click the binary
+   - **macOS, portable:** unpack the `.tar.gz` and double-click the binary
      (or start it from Terminal: `./tamidas-modbus-simulator-macos-arm64`). These builds are signed and
      notarised too; if macOS asks once about a file downloaded from the internet, click **Open**.
      Apple silicon uses the `arm64` build, Intel the `x64` build.
